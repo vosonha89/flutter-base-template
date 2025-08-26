@@ -6,6 +6,7 @@
     "start": "flutter run --debug",
     "build:android-debug": "flutter build apk --debug",
     "build:ios-debug": "flutter build ios --debug",
+    "bundle:android-release": "flutter build appbundle --release",
     "test": "flutter test"
   },
   "repository": {
