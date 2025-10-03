@@ -18,7 +18,11 @@ class LoginWidgetState extends LoginLogic {
           children: [
             ElevatedButton(
               onPressed: goHome,
-              child: Text('Go Home', key: Key('goHome')),
+              child: Text(l10n.goHome, key: Key('goHome')),
+            ),
+            ElevatedButton(
+              onPressed: changeLanguage,
+              child: Text(l10n.changeLanguage, key: Key('changeLanguage')),
             ),
           ],
         ),
